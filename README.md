@@ -9,7 +9,7 @@ Computer Engineering student in the international joint degree program between *
 - 🌍 Open to **Erasmus+ internship** opportunities in Europe (2027)
 
 ### Tech
-`Java` · `C` · `Linux` · `Git` · `Docker` · `AWS` (learning)
+`Java` · `C` · `C++` · `Linux` · `Git` · `Docker` · `AWS` (learning)
 
 ### Contact
 📧 smestanov007@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/samad-mastanov/)
