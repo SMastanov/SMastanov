@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Samad 👋
 
-<!--
-**SMastanov/SMastanov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student in the international joint degree program between **Ankara University** and **Azerbaijan Technical University**.
 
-Here are some ideas to get you started:
+- ☁️ Focused on **Cloud & DevOps**, currently learning **AWS, Linux, Docker and CI/CD**
+- 🏆 **NERC** (ICPC Northern Eurasia) regional finalist in competitive programming
+- 🎓 GPA 3.99/4.00
+- 🌱 Currently building: a containerized app with CI/CD deployed on AWS
+- 🌍 Open to **Erasmus+ internship** opportunities in Europe (2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+`Java` · `C` · `Linux` · `Git` · `Docker` · `AWS` (learning)
+
+### Contact
+📧 smestanov007@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/samad-mastanov/)
