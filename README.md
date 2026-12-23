@@ -2,6 +2,8 @@
 
 Computer Engineering student in the joint degree program of Ankara University and Azerbaijan Technical University.
 
+I have a strong background in algorithms and data structures, built through competitive programming in C++.
+
 I'm learning cloud and DevOps (AWS, Linux, Docker, CI/CD) and looking for an Erasmus+ traineeship in Europe in 2027.
 
 ### Projects
