@@ -1,17 +1,16 @@
-# Hi, I'm Samad 👋
+# Hi, I'm Samad
 
-Computer Engineering student in the international joint degree program between **Ankara University** and **Azerbaijan Technical University**.
+Computer Engineering student in the joint degree program of Ankara University and Azerbaijan Technical University.
 
-- ☁️ Focused on **Cloud & DevOps**, currently learning **AWS, Linux, Docker and CI/CD**
-- 🏆 **ICPC NERC 2025** (Northern Eurasia Finals) finalist with team AzTU 4 ([my solutions](https://github.com/SMastanov/competitive-programming))
-- 🎓 GPA 3.99/4.00
-- 🌱 Next project: a containerized app with CI/CD on AWS
-- 🌍 Open to **Erasmus+ internship** opportunities in Europe (2027)
+I'm learning cloud and DevOps (AWS, Linux, Docker, CI/CD) and looking for an Erasmus+ traineeship in Europe in 2027.
 
-### Tech
-- **Languages:** `Java` · `C` · `C++`
-- **Basics:** `Git` · `Docker`
-- **Learning:** `Linux` · `AWS`
+### Projects
+- [lichess-bot](https://github.com/SMastanov/lichess-bot): a chess bot for Lichess, in Python
+- [Library Management System](https://github.com/SMastanov/library-management-system-final-project-): a console app in Java
+- [competitive-programming](https://github.com/SMastanov/competitive-programming): C++ solutions from Eolymp and from ICPC contests with my university team, including NERC 2025
+
+### Languages
+C++, Java, C, Python
 
 ### Contact
-📧 smestanov007@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/samad-mastanov/)
+[smestanov007@gmail.com](mailto:smestanov007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/samad-mastanov/)
